@@ -35,4 +35,4 @@ Selected publications
 Contact
 =======
 
-andreas[dot]]kehl[at]]uni[dash]tuebingen[dot]de
+andreas[dot]kehl[at]uni[dash]tuebingen[dot]de

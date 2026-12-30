@@ -38,6 +38,6 @@ Academic service
 
 * Peer reviews for *Lingua* (2023, 2025) and *Glossa* (2024)
 * Workshop organization: *Modeling Common Ground Across Divides: Interdisciplinary Approaches to Polarized Political Discourse*, Tübingen, 11–12 June 2026
-* Workshop organization: *Information Structure and Ambiguity – The Process of Integrating Sentences into Discourse*, Tübingen, 7–9 October 2019
+* Workshop organization: *Information Structure and Ambiguity: The Process of Integrating Sentences into Discourse*, Tübingen, 7–9 October 2019
 
 See also [Publications]({{ site.baseurl }}/publications/), [Talks and posters]({{ site.baseurl }}/talks/) and [Teaching]({{ site.baseurl }}/teaching/).
