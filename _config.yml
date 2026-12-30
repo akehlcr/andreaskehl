@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Andreas Kehl / Site Title"
+title                    : "Andreas Kehl"
 title_separator          : "-"
 name                     : &name "Andreas Kehl"
-description              : &description "personal description"
+description              : &description "Andreas Kehl, linguist at the University of Tübingen: formal and experimental syntax and pragmatics"
 url                      : https://akehlcr.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "/andreaskehl" # the subpath of your site, e.g. "/blog"
 repository               : "akehlcr/andreaskehl"
@@ -24,7 +24,7 @@ author:
   avatar           : "profile.png"
   name             : "Andreas Kehl"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Linguist working on formal and experimental syntax and pragmatics"
   location         : "Tübingen, Germany"
   employer         : "University of Tübingen"
   uri              : # URL
@@ -161,6 +161,12 @@ exclude:
   - .asset-cache
   - .bundle
   - .github
+  - CONTRIBUTING.md
+  - README.md
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
   - .jekyll-assets-cache
   - .sass-cache
   - assets/js/_main.js
@@ -302,6 +308,7 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jemoji
+  - jekyll-redirect-from
 
 # Mimic GitHub Pages with --safe
 whitelist:
@@ -310,6 +317,7 @@ whitelist:
   - jekyll-paginate
   - jekyll-sitemap
   - jemoji
+  - jekyll-redirect-from
 
 
 # Archives
