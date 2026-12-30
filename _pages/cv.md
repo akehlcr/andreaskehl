@@ -19,8 +19,8 @@ Academic employment
 Education
 =========
 
-* **3/2023**: Doctor of Philosophy (*summa cum laude*), University of TübingenDissertation: "Adjunct islands in English: Theoretical perspectives and experimental evidence"
-* **7/2016**: M.A. in English linguistics, University of TübingenThesis: "The restriction on predicative codas in existential *there*-clauses: Theoretical and empirical perspectives"
+* **3/2023**: Doctor of Philosophy (*summa cum laude*), University of Tübingen; Dissertation: "Adjunct islands in English: Theoretical perspectives and experimental evidence"
+* **7/2016**: M.A. in English linguistics, University of Tübingen; Thesis: "The restriction on predicative codas in existential *there*-clauses: Theoretical and empirical perspectives"
 * **5/2015**: *1. Staatsexamen* in English and Political Science, University of Tübingen
 
 Grants
