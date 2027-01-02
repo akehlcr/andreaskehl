@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Temporary Lecturer at the English Department of the University of Tübingen, and a principal investigator in the Collaborative Research Center 1718.
+My research focuses on how sentence structure, meaning and context interact. In formal and experimental syntax, I study island constraints, especially extraction from adjuncts in English, using theoretical analysis and acceptability experiments. I also investigate how non-canonical word orders such as locative inversion relate to surprise and Common Ground. In the Collaborative Research Center 1718, I extend these questions to political discourse, examining how speakers strategically construct Common Ground in polarized discourse.
 
 Research interests
 ==================
